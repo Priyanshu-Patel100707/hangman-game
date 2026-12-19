@@ -1,3 +1,21 @@
+# Hangman Game
+
+A simple console-based Hangman game written in Python.
+
+## Features
+- 5 predefined words chosen randomly
+- 6 incorrect guesses allowed
+- Input validation
+
+## How to Run
+python hangman.py
+
+## Concepts Used
+random, while loop, if-else, strings, lists
+
+
+
+
 import random
 
 # List of 5 predefined words
